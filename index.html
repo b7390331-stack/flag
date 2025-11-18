@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+         .flag{
+            position: relative;
+            bottom: 2px solid black;
+            width: 600px;
+            height: 320px;
+            background: linear-gradient(to bottom,  blue 0px 100px, red 100px 110px, white 110px 210px, red 210px 220px, green 220px)
+        }
+        .moon {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            height: 80px;
+            width: 80px;
+            background-color: white;
+            border-radius: 50%;
+            left: 60px;
+            top: 10px;
+        }
+
+        .moon::after {
+            content: '';
+            left: 20px;
+            width: 75px;
+            height: 75px;
+            border-radius: 50%;
+            display: block;
+            position: absolute;
+            background-color: blue;
+        }
+        .stars {
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 125px;
+            flex-wrap: wrap;
+            top: 6px;
+            gap: 5px;
+            left: 120px;
+        }
+        .stars span {
+            width: 20px;
+            height: 20px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="flag">
+        <div class="moon">
+            <div class="stars">
+                <span></span>
+                <span></span>
+                <span>★</span>
+                <span>★</span>
+                <span>★</span>
+                <span></span>
+                <span>★</span>
+                <span>★</span>
+                <span>★</span>
+                <span>★</span>
+                <span>★</span>
+                <span>★</span>
+                <span>★</span>
+                <span>★</span>
+                <span>★</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
